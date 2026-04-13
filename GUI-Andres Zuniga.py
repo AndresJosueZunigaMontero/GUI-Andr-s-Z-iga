@@ -40,7 +40,9 @@ def pares_aux(num, op):
 def ananum():                          
     if Ventanaprincipal.sec is not None:
         Ventanaprincipal.sec.destroy()
-
+        #hola
+    
+    print("Abrir ventana de analisis de numeros")
     ventanaananum = tk.Toplevel()
     Ventanaprincipal.sec = ventanaananum
     ventanaananum.title('Análisis de números')
